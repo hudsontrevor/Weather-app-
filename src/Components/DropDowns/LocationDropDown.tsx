@@ -24,13 +24,14 @@ function LocationDropDown({ getCoords, loc }: Props) {
     if (!location) {
         return <p>Loading cities...</p>;
     }
+
     return (
-        <Select  >
+        <Select cl >
             <SelectTrigger className="w-[180px]">
                 <SelectValue placeholder="Countries" />
             </SelectTrigger>
 
-            <SelectContent className="z-[] ">
+            <SelectContent className="z-[1001] ">
                 <SelectGroup className={"w-full"}>
                     {Object.entries(location).map(([name, { lat, lon }]) => (
 
